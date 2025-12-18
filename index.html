@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rollos de Nuez Artesanales</title>
+    <meta name="description" content="Rollos de nuez premium en Monclova. Sabores Snickers y Milky Way.">
+
+    <!-- Fonts: Usando Montserrat para un look moderno y bold como la referencia -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700;800&family=Open+Sans:wght@400;600&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+    <!-- FontAwesome para iconos -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+        integrity="sha512-9usAa10IRO0HhonpyAIVpjrylPvoDwiPUiKdWk5t3PyolY1cOd4DSE0Ga+ri4AuTroPR5aQvXU9xC6qOPnzFeg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+
+    <!-- Navbar Minimalista -->
+    <nav>
+        <div class="logo">
+            <i class="fa-solid fa-cookie-bite"></i> SWEET ROLLS
+        </div>
+        <div class="nav-links">
+            <a href="#inicio">INICIO</a>
+            <a href="#menu">SABORES</a>
+            <a href="#video">VIDEO</a>
+            <a href="#ubicacion">UBICACIÓN</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header id="inicio" class="hero">
+        <div class="hero-content">
+            <h1 class="animate-fade-up">EL PLACER <br> <span class="text-highlight">ARTESANAL</span></h1>
+            <p class="animate-fade-up delay-1">Rollos de nuez premium hechos en Monclova. Con el auténtico sabor de
+                Snickers y Milky Way.</p>
+            <a href="#menu" class="btn-primary animate-fade-up delay-2">VER MENÚ</a>
+        </div>
+    </header>
+
+    <!-- Seccion de Productos (Grid Oscuro) -->
+    <section id="menu" class="menu-section">
+        <h2 class="section-title">NUESTRAS ESTRELLAS</h2>
+
+        <div class="cards-container">
+            <!-- Card 1: Snickers -->
+            <article class="card">
+                <div class="card-image">
+                    <img src="./assets/card-snickers-custom.png" alt="Rollo de Nuez Snickers">
+                    <div class="brand-badge snickers-bg">
+                        <!-- Logo Snickers SVG Placeholder -->
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/d/d6/Snickers_Logo.svg"
+                            alt="Snickers Logo">
+                    </div>
+                </div>
+                <div class="card-content">
+                    <h3>SNICKERS EDITION</h3>
+                    <p>La combinación perfecta de caramelo, cacahuate y chocolate sobre nuestro rollo artesanal.</p>
+                    <div class="card-footer">
+                        <span class="price-pill">$90 MXN</span>
+                    </div>
+                    <a href="https://wa.me/528661076660?text=Hola%2C%20quiero%20pedir%20el%20rollo%20de%20SNICKERS"
+                        target="_blank" class="btn-card">PEDIR AHORA</a>
+                </div>
+            </article>
+
+            <!-- Card 2: Milky Way -->
+            <article class="card">
+                <div class="card-image">
+                    <img src="./assets/card-milky-hq.png" alt="Rollo de Nuez Milky Way">
+                    <div class="brand-badge milky-bg">
+                        <!-- Logo Milky Way SVG Placeholder -->
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/Milky_Way_2020_logo.svg/512px-Milky_Way_2020_logo.svg.png"
+                            alt="Milky Way Logo">
+                    </div>
+                </div>
+                <div class="card-content">
+                    <h3>MILKY WAY EDITION</h3>
+                    <p>Cremoso nougat y caramelo envuelto en chocolate con leche. Suavidad extrema.</p>
+                    <div class="card-footer">
+                        <span class="price-pill">$90 MXN</span>
+                    </div>
+                    <a href="https://wa.me/528661076660?text=Hola%2C%20quiero%20pedir%20el%20rollo%20de%20MILKY%20WAY"
+                        target="_blank" class="btn-card">PEDIR AHORA</a>
+                </div>
+            </article>
+
+        </div>
+    </section>
+
+    <!-- Video Section -->
+    <section id="video" class="video-section">
+        <div class="video-container">
+            <div class="video-overlay-text">
+                <h2>CALIDAD VISUAL</h2>
+                <p>Mira de cerca la textura y frescura.</p>
+            </div>
+            <video controls poster="./assets/hero-bg.png">
+                <source src="./assets/promo_video.mp4" type="video/mp4">
+                Tu navegador no soporta video.
+            </video>
+        </div>
+    </section>
+
+    <footer id="ubicacion">
+        <div class="footer-content">
+            <div class="location-icon">
+                <i class="fa-solid fa-location-dot"></i>
+            </div>
+            <h3>MONCLOVA, COAHUILA</h3>
+            <p>Pedidos directos a WhatsApp</p>
+            <p class="phone-number">866 107 6660</p>
+            <a href="https://wa.me/528661076660?text=Hola%2C%20buen%20d%C3%ADa.%20Me%20gustar%C3%ADa%20hacer%20un%20pedido%20de%20rollos%20de%20nuez%20y%20conocer%20los%20sabores%20disponibles.%20%C2%A1Gracias%21"
+                class="btn-whatsapp">
+                <i class="fa-brands fa-whatsapp"></i> ENVIAR MENSAJE
+            </a>
+        </div>
+        <div class="copyright">
+            &copy; 2025 Sweet Rolls. Todos los derechos reservados.
+        </div>
+    </footer>
+
+</body>
+
+</html>
